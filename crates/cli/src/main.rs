@@ -1,3 +1,3 @@
 fn main() {
-    println!("Hello, world!");
+    println!("Square of 4 is {}", index::square(4));
 }
